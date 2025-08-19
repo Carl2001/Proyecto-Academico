@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" style="margin:0; padding:0;">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+    <title>Pago Rechazado</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f4f4; font-family: Arial, sans-serif;">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin:0; padding:50px 0;">
+        <tr>
+            <td align="center">
+                <table width="600" style="background:#ffffff; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+                    <tr>
+                        <td style="background-color:#e74c3c; padding:20px; text-align:center; color:#ffffff;">
+                            <h1 style="margin:0; font-size:24px;">Pago Rechazado</h1>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 30px;">
+                            <p>Hola <strong>{nombre}</strong>,</p>
+                            <!-- Similar a la anterior, cambia el mensaje principal -->
+                            <p>Tu pago de <strong>{monto} USD</strong> fue rechazado debido a **fondos insuficientes** en la tarjeta proporcionada.</p>
+                            <p><strong>Motivo:</strong> {motivo_rechazo}</p>
+                            <p><strong>Tipo de Tarjeta:</strong> {tipo_tarjeta} ({tipo_funding})</p>
+                            <p><strong>ID de Pago:</strong> {id_pago}</p>
+                            <p style="color:#e74c3c;">Intenta con otra tarjeta válida.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="background-color:#f4f4f4; text-align:center; padding:10px;">
+                            <p style="font-size:12px; color:#999;">© 2024 Tu Empresa. Todos los derechos reservados.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

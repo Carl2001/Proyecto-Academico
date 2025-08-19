@@ -1,0 +1,157 @@
+/* src/components/PaymentForm.css */
+
+/* Contenedor principal */
+.payment-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    margin: 50px auto;
+    max-width: 550px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+/* Título del formulario */
+.payment-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #333333;
+    text-align: center;
+}
+
+.payment-field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.payment-field label {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* Estilo del campo de entrada */
+.payment-field input,
+.payment-field select,
+.CardElement {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+    transition: border-color 0.3s ease;
+}
+
+.payment-field input:hover,
+.payment-field select:hover,
+.CardElement:hover {
+    border-color: #4a90e2;
+}
+
+.payment-row {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.payment-row .payment-field {
+    flex: 1;
+}
+
+/* Botón de pago */
+.payment-container button {
+    width: 106%;
+    padding: 12px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment-container button:hover {
+    background-color: #357ab8;
+}
+
+.payment-container button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Estilo de modal*/
+.modal-overlay {
+    background-color: rgba(0, 0, 0, 0.75);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: linear-gradient(135deg, #e0f7fa, #ffffff);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.modal h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #00796b;
+}
+
+.modal p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #455a64;
+    line-height: 1.5;
+}
+
+.modal button {
+    background-color: #009688;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.modal button:hover {
+    background-color: #00796b;
+    transform: scale(1.05);
+}
+
+.modal button:active {
+    background-color: #004d40;
+    transform: scale(0.95);
+}
